@@ -1,0 +1,36 @@
+total_spots = 10   
+occupied = 0       
+
+print("Ultra Basic Parking System")
+
+while True:
+    print("\n1. Park a vehicle")
+    print("2. Remove a vehicle")
+    print("3. Show status")
+    print("0. Exit")
+
+    ch = input("Enter choice: ")
+
+    if ch == "1":
+        if occupied < total_spots:
+            occupied += 1
+            print("Vehicle parked!")
+        else:
+            print("Parking full!")
+
+    elif ch == "2":
+        if occupied > 0:
+            occupied -= 1
+            print("Vehicle removed!")
+        else:
+            print("Parking is already empty.")
+
+    elif ch == "3":
+        print(f"Occupied: {occupied} / {total_spots}")
+
+    elif ch == "0":
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid choice!")
